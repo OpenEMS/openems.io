@@ -972,6 +972,36 @@
 </li>
 </ul>
 </div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_battery_sources"><a class="anchor" href="#_battery_sources"></a>Battery sources</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p><code>Victron.Battery</code> reads the selected battery service from the Victron GX Modbus/TCP server. The default source is the CAN-bus BMS (Unit-ID 225). To use the virtual battery produced by <code>dbus-battery-aggregator</code>, configure:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Battery source: <code>DBUS_AGGREGATOR</code></p>
+</li>
+<li>
+<p>Modbus Unit-ID: <code>99</code> (the aggregator&#8217;s default DeviceInstance)</p>
+</li>
+<li>
+<p>Nominal battery voltage: the nominal voltage of the battery bank, in V (decimal values are supported; use the rated nominal voltage, not the charge voltage)</p>
+</li>
+<li>
+<p>Minimum discharge voltage: the BMS-approved minimum voltage of the battery bank, in V (decimals are rounded up to the next whole volt for the integer channel)</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>The aggregator combines its serial batteries into one battery service; configure one <code>Victron.Battery</code> component for that aggregate rather than one component per physical pack. The minimum discharge voltage is required because the aggregate service does not provide it. Confirm the DeviceInstance and Modbus register values on the GX before enabling battery control.</p>
+</div>
+<div class="paragraph">
+<p>Battery capacity is reported by the Victron Modbus service in Ah and converted to OpenEMS Wh using the configured nominal battery voltage.</p>
+</div>
 <div class="paragraph">
 <p>Open Issues:</p>
 </div>
