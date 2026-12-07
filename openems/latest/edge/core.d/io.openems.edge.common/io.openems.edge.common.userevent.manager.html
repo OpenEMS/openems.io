@@ -1,0 +1,1499 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>User Event Manager :: Open Energy Management System</title>
+    <link rel="canonical" href="https://openems.github.io/openems.io/openems/latest/edge/core.d/io.openems.edge.common/io.openems.edge.common.userevent.manager.html">
+    <meta name="keywords" content="AsciiDoc">
+    <meta name="generator" content="Antora 3.2.3">
+    <link rel="stylesheet" href="../../../../../_/css/site.css">
+  </head>
+  <body class="article">
+<header class="header">
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <a class="navbar-item" href="https://openems.github.io/openems.io">Open Energy Management System</a>
+      <button class="navbar-burger" aria-controls="topbar-nav" aria-expanded="false" aria-label="Toggle main menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div id="topbar-nav" class="navbar-menu">
+      <div class="navbar-end">
+        <div class="navbar-item">
+          <a class="navbar-item" href="https://github.com/OpenEMS/openems">
+            <span class="gitlink">
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header><div class="body">
+<div class="nav-container" data-component="openems" data-version="latest">
+  <aside class="nav">
+    <div class="panels">
+<div class="nav-panel-menu is-active" data-panel="menu">
+  <nav class="nav-menu">
+    <button class="nav-menu-toggle" aria-label="Toggle expand/collapse all" style="display: none"></button>
+    <h3 class="title"><a href="../../../introduction.html">Open Energy Management System</a></h3>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="../../../introduction.html">Introduction</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="../../../gettingstarted.html">Getting Started</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="../../../coreconcepts.html">Core concepts &amp; terminology</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">OpenEMS Edge</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../../architecture.html">Architecture</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../../configuration.html">Configuration</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Nature</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../nature.d/io.openems.edge.battery.api.html">Battery API</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../nature.d/io.openems.edge.batteryinverter.api.html">Battery-Inverter API</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../nature.d/io.openems.edge.controller.api.html">Controller API</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../nature.d/io.openems.edge.evse.api.html">Electric Vehicle Supply Equipment (EVSE) Api</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../nature.d/io.openems.edge.ess.api.html">ESS (Energy Storage System)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../nature.d/io.openems.edge.evcs.api.html">EVCS (Electric Vehicle Charging Station)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../nature.d/io.openems.edge.io.api.html">I/O (Digital or Analog Input/Output)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../nature.d/io.openems.edge.meter.api.html">Meter API</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../nature.d/io.openems.edge.heat.api.html">OpenEMS Edge Heat Api</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../nature.d/io.openems.edge.energy.api.html">OpenEMS Energy API</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../nature.d/io.openems.edge.predictor.api.html">Predictor</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../nature.d/io.openems.edge.scheduler.api.html">Scheduler</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../nature.d/io.openems.edge.thermometer.api.html">Thermometer</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../nature.d/io.openems.edge.timeofusetariff.api.html">Time-Of-Use Tariff API</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../nature.d/io.openems.edge.timedata.api.html">Timedata</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../nature.d/io.openems.edge.weather.api.html">Weather API</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Scheduler</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../scheduler.d/io.openems.edge.scheduler.allalphabetically.html">All-Alphabetically</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../scheduler.d/io.openems.edge.scheduler.daily.html">Daily</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../scheduler.d/io.openems.edge.scheduler.fixedorder.html">Fixed Order</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../scheduler.d/io.openems.edge.scheduler.jscalendar.html">JSCalendar</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Controller</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <span class="nav-text"><a id="_api_backend"></a></span>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <span class="nav-text"><a id="_api_modbus"></a></span>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <span class="nav-text"><a id="_api_mqtt"></a></span>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <span class="nav-text"><a id="_api_rest"></a></span>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <span class="nav-text"><a id="_api_websocket"></a></span>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.asymmetric.balancingcosphi.html">Asymmetric Balancing Cos-Phi</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.asymmetric.fixreactivepower.html">Asymmetric Fix Reactive Power</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.asymmetric.peakshaving.html">Asymmetric Peak-Shaving</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.asymmetric.phaserectification.html">Asymmetric Phase Rectification</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.channelthreshold.html">Channel-Threshold</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.chp.soc.html">CHP control via State-of-Charge (SoC)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.cleverpv.html">Clever-PV</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.ess.stepsoc.html">Controller Ess Step SoC</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.ess.cycle.html">Cycle Controller</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.debug.log.html">Debug Log</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.debug.detailedlog.html">Detailed Debug Log</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.ess.html">ESS (Energy Storage System) Single Controller</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.ess.acisland.html">ESS AC-Island</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.ess.activepowervoltagecharacteristic.html">ESS Active Power Voltage Characteristic</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.ess.balancing.html">ESS Balancing</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.ess.delaycharge.html">ESS Delay Charge</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.ess.delayedselltogrid.html">ESS Delayed Sell-To-Grid</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.ess.emergencycapacityreserve.html">ESS Emergency Capacity Reserve</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.ess.fastfrequencyreserve.html">ESS Fast Frequency Reserve</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.ess.fixstateofcharge.html">ESS Fix State Of Charge</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.ess.gridoptimizedcharge.html">ESS Grid Optimized Charge</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.ess.limittotaldischarge.html">ESS Limit Total Discharge</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.ess.linearpowerband.html">ESS Linear Power Band</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.ess.mindischargeperiod.html">ESS Minimum Discharge Period</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.ess.reactivepowervoltagecharacteristic.html">ESS Reactive Power Voltage Characteristic</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.ess.selltogridlimit.html">ESS Sell-To-Grid Limit</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.ess.sohcycle.html">ESS SoH Cycle Controller</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.ess.standby.html">ESS Standby</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.ess.timeofusetariff.html">ESS Time-of-Use Tariff</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.ess.limiter14a.html">ESS §14a EnWG Controller</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.evcs.html">EVCS</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.evcs.fixactivepower.html">EVCS Fix Active Power</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.evse.html">EVSE Controllers</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.generic.jsonlogic.html">Generic JsonLogic</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.highloadtimeslot.html">High-Load Timeslot</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.ess.hybrid.surplusfeedtogrid.html">Hybrid-Ess Surplus-Feed-To-Grid Controller</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.io.alarm.html">IO Alarm</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.io.analog.html">IO Analog Controller</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.io.channelsinglethreshold.html">IO Channel-Single-Threshold</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.io.fixdigitaloutput.html">IO Fix Digital Output</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.io.heatingelement.html">IO Heating Element</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.io.heating.room.html">IO Heating Room</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.io.heatpump.sgready.html">IO SG-Ready Heat Pump</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.ortsnetzauslastung.html">Ortsnetz-Auslastung</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.pvinverter.fixpowerlimit.html">PV-Inverter Fix Power Limit</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.pvinverter.selltogridlimit.html">PV-Inverter Sell-To-Grid limit</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.symmetric.balancingschedule.html">Symmetric Balancing Schedule</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.ess.fixactivepower.html">Symmetric Fix Active Power</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.symmetric.fixreactivepower.html">Symmetric Fix Reactive Power</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.symmetric.limitactivepower.html">Symmetric Limit Active Power</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.symmetric.peakshaving.html">Symmetric Peak-Shaving</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.symmetric.randompower.html">Symmetric Random-Power</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../controller.d/io.openems.edge.controller.symmetric.timeslotpeakshaving.html">Symmetric Timeslot Peak-Shaving</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Bridge</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../bridge.d/io.openems.edge.bridge.http.html">HTTP Bridge</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../bridge.d/io.openems.edge.bridge.mbus.html">M-Bus Bridge</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../bridge.d/io.openems.edge.bridge.modbus.html">Modbus Bridge</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../bridge.d/io.openems.edge.bridge.mqtt.html">MQTT Bridge</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../bridge.d/io.openems.edge.bridge.onewire.html">OneWire Bridge</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Device &amp; Service</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.meter.abb.html">ABB B23 M-Bus Meter</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.evcs.abl.html">ABL eM4 charging station</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.evcs.ocpp.abl.html">ABL OCPP Charging Station</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.evse.chargepoint.bender.html">Abstract Bender Charge Point</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.ess.adstec.storaxe.html">ADS-TEC StoraXe Energy Storage System</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.aircooling.seifert.html">Aircooling Seifert</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.evse.chargepoint.alpitronic.html">Alpitronic Hypercharger</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.evse.chargepoint.ambibox.html">Ambibox ambiCHARGE Home</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.meter.artemes.am2.html">Artemes AM-2 Meter</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.heat.askoma.html">Askoma Heating Element</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.meter.bcontrol.em300.html">B-Control / TQ-Systems EM300 Meter</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.meter.bgetech.html">BGE-TECH DRT428M-2 Meter</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.aircooling.blueeplus.html">Blue E Plus Cooling Unit</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.battery.bmw.html">BMW Battery</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.bosch.bpts5hybrid.html">Bosch BPT-S 5 Hybrid</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.braiinsos.html">Braiins OS Bitcoin Miner</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.battery.bydcommercial.html">BYD Battery-Box Commercial C130</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.meter.camillebauer.aplus.html">Camille Bauer APLUS Meter</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.meter.carlo.gavazzi.html">Carlo Gavazzi Electricity Meters</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.meter.chint.html">Chint Energy Meters</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.meter.discovergy.html">Discovergy Smart Meter</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.meter.eastron.html">Eastron / Microcare SDM Meters</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.edge2edge.html">Edge-2-Edge</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.ess.core.html">ESS Power - Power Distribution</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.evse.chargepoint.alfen.html">EVSE Charge-Point Alfen</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.evse.electricvehicle.generic.html">EVSE Electric-Vehicle Generic</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.ess.fenecon.commercial40.html">FENECON Commercial 40 AC/DC/Hybrid</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.battery.fenecon.commercial.html">FENECON Commercial Battery</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.fenecon.dess.html">FENECON DESS</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.battery.fenecon.home.html">FENECON Home Battery</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.fenecon.mini.html">FENECON Mini 3-3 | 3-6</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.fenecon.pro.html">FENECON Pro 9-12</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.io.filipowski.html">Filipowski (F&amp;F) Analog Output MR-AO-1</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.fronius.html">Fronius</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.evcs.goe.chargerhome.html">Go-e Charger Home Charging Station</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.evcs.goe.html">Go-e Gemini Charging Station</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.goodwe.html">GoodWe ET and BT-Series Hybrid Inverters</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.io.gpio.html">GPIO (General Purpose Input/Output)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.meter.hager.html">Hager ECR380D Meter</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.evse.chargepoint.hardybarth.html">Hardy Barth Charging Stations</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.evse.chargepoint.heidelberg.html">Heidelberg Connect Charging Station</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.evcs.heidelberg.html">Heidelberg Wallbox Energy Control Charging Station</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.firealarmsystem.hekatron.html">Hekatron Fire Alarm System</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.huawei.html">Huawei </a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.fluidcooling.hydac.html">Hydac Fluid Cooling</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.evcs.ocpp.ies.keywatt.singleccs.html">IES KeyWatt Charging Station</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.meter.janitza.html">Janitza Energy Meters</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.temperature.jumo.html">Jumo HydroTrans S20</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.batteryinverter.kaco.blueplanetgridsave.html">KACO blueplanet gridsave</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.kaco.blueplanet.hybrid10.html">KACO blueplanet hybrid 10.0 TL3</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.pvinverter.kaco.blueplanet.html">KACO blueplanet PV inverter</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.katek.edcom.html">Katek EDCOM Library</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.meter.kdk.html">KDK 420506PRO20-U (2PU CT) Professional Meter</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.evse.chargepoint.keba.html">KEBA KeContact Charging Station</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.io.kmtronic.html">KMtronic Modbus Relay Board</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.kostal.html">KOSTAL Inverters</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.pvinverter.kostal.html">KOSTAL Solar Electric</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.evse.chargepoint.mennekes.html">Mennekes Charging Station</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.heat.mypv.html">my-PV Heating element</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.io.offgridswitch.html">Off-Grid Switch (Emergency Power Switch)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.onewire.thermometer.html">OneWire Thermometer</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.meter.opendtu.html">OpenDTU Meter</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.evcs.openwb.html">OpenWB Series2 Charging Station</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.meter.phoenixcontact.html">Phoenix Contact EEM-MB370-24DC Meter</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.phoenixcontact.plcnext.html">Phoenix Contact PLCnext</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.meter.plexlog.html">Plexlog Datalogger</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.meter.pqplus.html">PQ-Plus UMD96 / UMD97 Power Meters</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.protectionrelay.telehaase.html">Protection Relay Tele Haase</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.battery.pylontech.html">Pylontech Powercube M2 Battery</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.batteryinverter.refu.html">REFU Battery Inverter</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.io.revpi.html">RevolutionPi DigitalIO Module</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.ess.samsung.html">Samsung ESS</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.ess.saxpower.html">SAX Power ESS</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.meter.schneider.acti9.smartlink.html">Schneider Acti9 Smartlink Meter</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.io.shelly.html">Shelly WiFi Relay Switch</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.meter.siemens.html">Siemens Energy Meters</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.io.siemenslogo.html">Siemens LOGO! Programmable Logic Controller</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.batteryinverter.sinexcel.html">Sinexcel Battery Inverter</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.sma.html">SMA</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.meter.socomec.html">Socomec Energy Meters</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.pvinverter.solarlog.html">Solar-Log</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.solaredge.html">SolarEdge PV Inverter + Grid-Meter + Hybrid Inverters</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.battery.soltaro.html">Soltaro Battery Rack</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.evcs.spelsberg.html">Spelsberg SMART PRO charging station (BETA)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.sungrow.html">Sungrow Energy Storage System and PV-Inverter</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.system.fenecon.html">System FENECON</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.tesla.powerwall2.html">Tesla Powerwall 2</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.victron.html">Victron Battery Inverter</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.gassensor.vigilex.html">Vigilex VIGI-DT1 Multi-Gas &amp; Environmental Sensor</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.meter.virtual.html">Virtual Meters</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.evse.chargepoint.voltie.html">Voltie Charging Station</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.io.wago.html">WAGO Fieldbus Coupler 750-352</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.weather.openmeteo.html">Weather Open-Meteo</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.evcs.webasto.next.html">Webasto Next Charging Station (BETA)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.evcs.webasto.unite.html">Webasto Unite Charging Station (BETA)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.meter.weidmueller.html">Weidmueller 525 Meter</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.io.weidmueller.html">Weidmüller Fieldbus Coupler UR20</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../device_service.d/io.openems.edge.meter.ziehl.html">Ziehl EFR4001IP Meter</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Predictors</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../predictor.d/io.openems.edge.predictor.lstm.html">Long Short-Term Memory (LSTM)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../predictor.d/io.openems.edge.predictor.persistencemodel.html">Persistence-Model</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../predictor.d/io.openems.edge.predictor.profileclusteringmodel.html">Profile Clustering</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../predictor.d/io.openems.edge.predictor.production.linearmodel.html">Regression Model Production</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../predictor.d/io.openems.edge.predictor.similardaymodel.html">Similarday-Model</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Time-of-Use-Tariffs</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../tariff.d/io.openems.edge.timeofusetariff.ancillarycosts.html">Ancillary Costs</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../tariff.d/io.openems.edge.timeofusetariff.awattar.html">Awattar</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../tariff.d/io.openems.common.tariff.api.html">Common Tariff API</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../tariff.d/io.openems.edge.timeofusetariff.corrently.html">Corrently by STROMDAO</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../tariff.d/io.openems.edge.timeofusetariff.spottariff.html">EPEX SPOT</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../tariff.d/io.openems.common.tariff.entsoe.html">EPEX SPOT / ENTSO-E</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../tariff.d/io.openems.common.tariff.smard.html">EPEX SPOT / SMARD</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../tariff.d/io.openems.edge.timeofusetariff.ews.html">EWS Schönau</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../tariff.d/io.openems.edge.timeofusetariff.groupe.html">Groupe-E</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../tariff.d/io.openems.edge.timeofusetariff.luox.html">LUOX Energy</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../tariff.d/io.openems.edge.timeofusetariff.manual.html">Manually Configurable</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../tariff.d/io.openems.edge.timeofusetariff.rabotcharge.html">rabot.charge</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../tariff.d/io.openems.edge.timeofusetariff.hassfurt.html">Stadtwerk Hassfurt</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../tariff.d/io.openems.edge.timeofusetariff.swisspower.html">Swisspower</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../tariff.d/io.openems.edge.timeofusetariff.tibber.html">Tibber</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Timedata</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../timedata.d/io.openems.edge.timedata.influxdb.html">InfluxDB</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../timedata.d/io.openems.edge.timedata.rrd4j.html">RRD4J </a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Core Services</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../io.openems.edge.evcs.ocpp.common.html">Electric Vehicle Charging Station OCPP Common</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../io.openems.edge.ess.cluster.html">ESS Cluster</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../io.openems.edge.evcs.cluster.html">EVCS Cluster</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../io.openems.edge.evcs.core.html">EVCS Core</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../io.openems.edge.ess.generic.html">Generic Energy Storage System</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../io.openems.edge.evcs.ocpp.server.html">OCPP Server</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../io.openems.edge.energy.html">OpenEMS Energy</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../io.openems.edge.pvinverter.cluster.html">PV-Inverter Cluster</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../io.openems.edge.simulator.html">Simulated OpenEMS Components</a>
+  </li>
+  <li class="nav-item is-current-page" data-depth="3">
+    <a class="nav-link" href="io.openems.edge.common.userevent.manager.html">User Event Manager</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../../implement.html">Implementing a Device</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../../build.html">Build OpenEMS Edge</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Deploy</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../deploy/systemd.html">Deploy on Debian/Ubuntu</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../deploy/docker.html">Deploy to Docker</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">OpenEMS UI</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../../../ui/setup-ide.html">Setup IDE</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../../../ui/architecture.html">Architecture</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../../../ui/build.html">Build OpenEMS UI</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="../../../ui/implementing-a-widget/introduction.html">Implementing a UI Widget</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../../ui/implementing-a-widget/components/flat.html">Flat-Widget</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../../ui/implementing-a-widget/components/modal.html">Modal-Widget</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../../ui/implementing-a-widget/components/chart.html">Chart</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Deploy</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../../ui/deploy/docker.html">Deploy UI to Docker</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../../ui/deploy/nginx.html">Set up the nginx web server for OpenEMS UI</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">OpenEMS Backend</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../../../backend/architecture.html">Architecture</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../../../backend/backend-to-backend.html">Backend-to-Backend</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../../../backend/metadata.html">Metadata</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../../../backend/timedata.html">Timedata</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Service</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../../backend/service.d/io.openems.backend.metadata.file.html">Metadata File</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../../backend/service.d/io.openems.backend.metadata.odoo.html">Metadata Odoo</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../../backend/service.d/io.openems.backend.timedata.aggregatedinflux.html">Timedata Aggregated InfluxDB</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../../backend/service.d/io.openems.backend.timedata.dummy.html">Timedata Dummy </a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../../backend/service.d/io.openems.backend.timedata.influx.html">Timedata InfluxDB </a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Deploy</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../../backend/deploy/systemd.html">Deploy on Debian/Ubuntu</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../../backend/deploy/docker.html">Deploy to Docker</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="../../../component-communication/index.html">Component Communication</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Simulation</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../../../simulation/gitpod.html">Live-Demo on Gitpod</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../../../simulation/realtime.html">Real-Time Simulation</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../../../simulation/ui-history.html">UI History Simulation</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Developer Guide</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../../../development/overview.html">Overview</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">IDE Setup</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../../development/ide/eclipse.html">Eclipse</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../../../development/ide/intellij.html">IntelliJ</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../../../development/coding-guidelines.html">Coding Guidelines</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../../../development/documentation.html">Documentation</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="https://openems.github.io/openems.io/javadoc/">Javadoc</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </nav>
+</div>
+<div class="nav-panel-explore" data-panel="explore">
+  <div class="context">
+    <span class="title">Open Energy Management System</span>
+    <span class="version">latest</span>
+  </div>
+  <ul class="components">
+    <li class="component is-current">
+      <div class="title"><a href="../../../introduction.html">Open Energy Management System</a></div>
+      <ul class="versions">
+        <li class="version is-current is-latest">
+          <a href="../../../introduction.html">latest</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+    </div>
+  </aside>
+</div>
+<main class="article">
+<div class="toolbar" role="navigation">
+<button class="nav-toggle"></button>
+  <a href="../../../introduction.html" class="home-link"></a>
+<nav class="breadcrumbs" aria-label="breadcrumbs">
+  <ul>
+    <li><a href="../../../introduction.html">Open Energy Management System</a></li>
+    <li>OpenEMS Edge</li>
+    <li>Core Services</li>
+    <li><a href="io.openems.edge.common.userevent.manager.html">User Event Manager</a></li>
+  </ul>
+</nav>
+<div class="edit-this-page"><a href="https://github.com/OpenEMS/openems/tree/develop/doc/modules/ROOT/pages/edge/core.d/io.openems.edge.common/io.openems.edge.common.userevent.manager.adoc">Edit this Page</a></div>
+</div>
+  <div class="content">
+<aside class="toc sidebar" data-title="Contents" data-levels="2">
+  <div class="toc-menu"></div>
+</aside>
+<article class="doc">
+<h1 class="page">User Event Manager</h1>
+<div id="preamble">
+<div class="sectionbody">
+<div class="paragraph">
+<p>Reusable infrastructure for scheduling and executing component-specific user events.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_overview"><a class="anchor" href="#_overview"></a>1. Overview</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>The <code>UserEventManager</code> (<code>io.openems.edge.common.userevent.manager</code>) manages time-based JSCalendar events and provides the currently active event to an OpenEMS component. The generic base class delegates event types, schedule context and scheduling range to component-specific implementations. The same schedule can be used by live component cycles and the Energy Scheduler, which makes interactive and simulated behavior consistent.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_features"><a class="anchor" href="#_features"></a>2. Features</h2>
+<div class="sectionbody">
+<div class="ulist">
+<ul>
+<li>
+<p><strong>One definition, many events:</strong> A user-created event definition is resolved by the manager into several concrete events with calculated times. Example Peak Shaving: The user creates a definition "Peak Shaving Mon-Fri 17:00-19:00". For each day this results in (a) a <em>Peak Shaving event</em> that activates Peak Shaving during the event time (17:00-19:00), and (b) if required, a preceding <em>Smart event</em> that charges the storage to a target SOC before the start.</p>
+</li>
+<li>
+<p><strong>State inside the event:</strong> An event can store its own information, e.g. for the Smart event how much energy has already been charged. This state is preserved even when the schedule is recalculated (<code>applyStateFromExistingEvent</code>).</p>
+</li>
+<li>
+<p><strong>Reusable:</strong> New components or event types only need their own manager variant or definition; the core logic stays the same.</p>
+</li>
+<li>
+<p><strong>One logic for live and simulation:</strong> The same events run in the cycle and in the Energy Scheduler; the optimizer already considers user requirements during planning.</p>
+</li>
+<li>
+<p><strong>Simple usage:</strong> The component only asks "Which event is active right now?" - recurrences, time ranges and completion are handled by the manager.</p>
+</li>
+<li>
+<p><strong>Reliable completion:</strong> Completed events are remembered and do not reappear.</p>
+</li>
+<li>
+<p><strong>Thread-safe &amp; performant:</strong> The schedule is calculated in the background; the cycle and the optimizer read stable snapshots.</p>
+</li>
+<li>
+<p><strong>Decoupled:</strong> Event logic (e.g. <code>run</code>, <code>isExecutionPossible</code> of <code>EvseUserEvent</code>) is separated from the component and can be tested individually.</p>
+</li>
+<li>
+<p><strong>Reactive:</strong> Schedule changes can be subscribed to via <code>getOnUpdatedSchedule()</code>.</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_key_points"><a class="anchor" href="#_key_points"></a>3. Key points</h2>
+<div class="sectionbody">
+<div class="sect2">
+<h3 id="_the_central_classes"><a class="anchor" href="#_the_central_classes"></a>3.1. The central classes</h3>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 25%;">
+<col style="width: 75%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Class</th>
+<th class="tableblock halign-left valign-top">What is it?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>UserEventManager</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Abstract base class that manages all events of a component. Accepts the stored events created by the user, builds the schedule from them and provides the currently active event. Subclasses implement <code>buildScheduleContext()</code> and <code>buildTimeSpan()</code> (e.g. <code>EvseUserEventManager</code>, which covers today and tomorrow).</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>UserEvents</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Interface with the read access to the events (<code>getActiveEvent()</code>, <code>getActiveSchedule()</code>, <code>completeEvent()</code>, <code>createEshSnapshot()</code>). Implemented by the manager and by the snapshots returned from <code>createSnapshot()</code>.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>UserEventDefinition</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Describes a <em>type</em> of event (e.g. "Manual", "Smart"). The user creates a definition via the UI (type, time range, recurrence, payload) and it is stored as a <code>StoredUserEvent</code>. <code>UserEventDefinition.schedule(stored, builder, scheduleContext)</code> registers the concrete events on the <code>ScheduleBuilder</code> (<code>scheduleRepeatingEvent()</code> / <code>scheduleOneTimeEvent()</code>) using an <code>EventFactory</code> that has a priority and creates the events with calculated times. The key of the definition matches the type in the stored payload.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>ScheduledUserEvent</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">A <em>concrete</em> event at a specific point in time. Uniquely identified by its <code>Key</code> (stored event ID + component specific part, e.g. time). The interface only defines <code>getKey()</code> and <code>applyStateFromExistingEvent()</code>; the execution logic is defined by the component specific base class (EVSE: <code>EvseUserEvent</code> with <code>isExecutionPossible()</code>, <code>run()</code>, <code>trackChargedEnergy()</code>, <code>buildEshDetails()</code>, <code>evaluateWholeEshRun()</code>).</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>UserEventScheduleContext</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Component specific information that is passed to the <code>UserEventDefinition</code> while scheduling (EVSE: <code>EvseUserEventManager.ScheduleContext</code> with the <code>EvseState</code>).</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>Schedule</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">The calculated schedule in 15-minute resolution (<code>getActiveEvent()</code>, <code>getEventAtTime()</code>, <code>getEventByKey()</code>, <code>getEventsByTimeRange()</code>).</p></td>
+</tr>
+</tbody>
+</table>
+<div class="paragraph">
+<p><strong>Relationship:</strong> user definition (stored) &#8594; <code>UserEventDefinition.schedule()</code> registers <code>EventFactory</code> instances on the <code>ScheduleBuilder</code> &#8594; the builder creates multiple <code>ScheduledUserEvent</code> instances &#8594; the <code>UserEventManager</code> keeps them in the <code>Schedule</code> and provides the active one.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_the_key_points"><a class="anchor" href="#_the_key_points"></a>3.2. The key points</h3>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p><strong>One active event:</strong> At any point in time at most <em>one</em> event is active, even if several events overlap. The priority assigned by the <code>UserEventDefinition</code> during scheduling decides which one wins (higher value = higher priority; EVSE: "Manual" = 2, "Smart" = 1). <code>getActiveEvent()</code> returns only this one event; once it is completed, the next one in priority order becomes active.</p>
+</li>
+<li>
+<p><strong>Populate:</strong> The events come from the config (<code>jsCalendar</code>) and are set with <code>setStoredEventsByJsCalendar(&#8230;&#8203;)</code>.</p>
+</li>
+<li>
+<p><strong>Update:</strong> If a state relevant for scheduling changes, the component must tell the manager (EVSE: <code>setEvseState(&#8230;&#8203;)</code>).</p>
+</li>
+<li>
+<p><strong>Read:</strong> In each cycle, get the active event via <code>createSnapshot()</code> or <code>getActiveEvent()</code>; it may be <code>null</code>. In EVSE the single controller passes the snapshot to the cluster controller via <code>Params.userEvents()</code>.</p>
+</li>
+<li>
+<p><strong>Execute:</strong> Check the event (<code>isExecutionPossible</code>) and run it (<code>run</code>); the result is in the RunContext. In EVSE this is done by the cluster controller (<code>ControllerEvseClusterImpl</code>), which also forwards the charged energy via <code>trackChargedEnergy(&#8230;&#8203;)</code>.</p>
+</li>
+<li>
+<p><strong>Complete:</strong> An event finishes via <code>ScheduleEditor.markEventAsCompleted()</code> / <code>completeEvent(event)</code>; afterwards it is no longer active.</p>
+</li>
+<li>
+<p><strong>Observe:</strong> React to new schedules via <code>getOnUpdatedSchedule()</code>.</p>
+</li>
+<li>
+<p><strong>Clean up:</strong> <code>dispose()</code> in <code>@Deactivate</code> is mandatory.</p>
+</li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_integrating_into_a_component"><a class="anchor" href="#_integrating_into_a_component"></a>4. Integrating into a component</h2>
+<div class="sectionbody">
+<div class="sect2">
+<h3 id="_create_activate"><a class="anchor" href="#_create_activate"></a>4.1. Create (@Activate)</h3>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-java hljs" data-lang="java">this.userEventManager = new EvseUserEventManager(this.componentManager.getClock(), this.buildEventState());
+this.applyConfig(config);</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_load_events_from_the_config_activate_and_modified"><a class="anchor" href="#_load_events_from_the_config_activate_and_modified"></a>4.2. Load events from the config (@Activate and @Modified)</h3>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-java hljs" data-lang="java">var tasks = JSCalendar.Tasks.fromStringOrEmpty(this.componentManager.getClock(),
+    config.jsCalendar(), StoredUserEvent.GenericPayload.serializer());
+this.userEventManager.setStoredEventsByJsCalendar(tasks.tasks);</code></pre>
+</div>
+</div>
+<div class="admonitionblock warning">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-warning" title="Warning"></i>
+</td>
+<td class="content">
+<code>setStoredEvents(&#8230;&#8203;)</code> and <code>setStoredEventsByJsCalendar(&#8230;&#8203;)</code> block until the schedule has been recalculated.
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_keep_the_state_up_to_date"><a class="anchor" href="#_keep_the_state_up_to_date"></a>4.3. Keep the state up to date</h3>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-java hljs" data-lang="java">// e.g. every cycle or on channel onChange
+this.userEventManager.setEvseState(this.buildEventState());</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_pass_a_snapshot_to_other_components"><a class="anchor" href="#_pass_a_snapshot_to_other_components"></a>4.4. Pass a snapshot to other components</h3>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-java hljs" data-lang="java">new Params(..., this.userEventManager.createSnapshot());</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>The snapshot (<code>UserEvents</code>) retains the schedule at the time of creation and offers <code>getActiveEvent()</code>, <code>getActiveSchedule()</code>, <code>completeEvent()</code> and <code>createEshSnapshot(periods)</code>. Completions are forwarded to the manager.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_run_the_active_event_in_the_cycle"><a class="anchor" href="#_run_the_active_event_in_the_cycle"></a>4.5. Run the active event in the cycle</h3>
+<div class="paragraph">
+<p>Reference: <code>ControllerEvseClusterImpl.runEvent(&#8230;&#8203;)</code>.</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-java hljs" data-lang="java">var active = params.userEvents().getActiveEvent();
+if (active != null) {
+  active.trackChargedEnergy(chargedWhSinceLastCycle);
+
+  var context = new EvseUserEventManager.RunContext(eshMode, params.mode(), applySetPointAbility, isEvConnected);
+  if (active.isExecutionPossible(context)) {
+    active.run(context, new ScheduleEditor() {
+      @Override public void markEventAsCompleted() {
+        params.userEvents().completeEvent(active);
+        params.chargeSession().markUserEventAsCompleted(active.getKey());
+      }
+    });
+  }
+}
+var targetMode = context.getModeToApply() != null ? context.getModeToApply() : params.mode();</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_energy_scheduler_esh"><a class="anchor" href="#_energy_scheduler_esh"></a>4.6. Energy Scheduler (ESH)</h3>
+<div class="paragraph">
+<p>The Energy Scheduler simulates many variants over all periods. The user events must run through the same logic as at runtime, but must not modify the live schedule of the manager. Three types exist for this:</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 25%;">
+<col style="width: 75%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Type</th>
+<th class="tableblock halign-left valign-top">Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>UserEventsEsh</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Created once per optimization run (<code>createEshSnapshot</code>). Provides <code>getBaseEventInstances()</code> and <code>createRun()</code>.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>EshSchedule</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">A copy of the schedule per simulation (<code>createRun()</code>), with its own completion state.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>EshContext</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Defined by the component (EVSE: <code>EvseUserEventManager.EshContext</code>), not part of the common <code>UserEventsEsh</code>. The component creates it and lets the base events fill it via <code>buildEshDetails(&#8230;&#8203;)</code>, e.g. <code>addModesToOptimizer()</code>.</p></td>
+</tr>
+</tbody>
+</table>
+<div class="sect3">
+<h4 id="_flow"><a class="anchor" href="#_flow"></a>4.6.1. Flow</h4>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p><strong>OptimizationContext:</strong> Create one snapshot per component. The optimizer&#8217;s periods are passed in as <code>ScheduleBuilder.PeriodInfo</code> list (<code>goc.periods().toUserEventPeriodInfos()</code>). The component creates its <code>EshContext</code> and the base events (<code>getBaseEventInstances()</code>) fill it.</p>
+</li>
+<li>
+<p><strong>ScheduleContext:</strong> For each simulation (and component) get an <code>EshSchedule</code> copy via <code>createRun()</code>.</p>
+</li>
+<li>
+<p><strong>Simulator:</strong> For each period find the event, run it and mark completion in the copy.</p>
+</li>
+<li>
+<p><strong>Evaluator:</strong> In the last period evaluate all events via <code>getEvents()</code> (fitness).</p>
+</li>
+</ol>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_snapshot_in_the_optimizationcontext"><a class="anchor" href="#_snapshot_in_the_optimizationcontext"></a>4.6.2. Snapshot in the OptimizationContext</h4>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-java hljs" data-lang="java">.setOptimizationContext(goc -&gt; {
+  var singles = ImmutableList.&lt;OptimizationContextSingle&gt;builder();
+  for (var params : clusterConfig.singleParams().values()) {
+    var userEventsEsh = params.userEvents().createEshSnapshot(goc.periods().toUserEventPeriodInfos());
+
+    var eshContext = new EvseUserEventManager.EshContext();   // e.g. isRequiresJeneticsModes()
+    for (var event : userEventsEsh.getBaseEventInstances()) {
+      event.buildEshDetails(eshContext);
+    }
+    singles.add(new OptimizationContextSingle(params, userEventsEsh, eshContext));
+  }
+  ...
+})</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>If no schedule exists yet, the snapshot is empty (no events) - the code does not need to handle this separately.</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_own_schedule_copy_per_simulation"><a class="anchor" href="#_own_schedule_copy_per_simulation"></a>4.6.3. Own schedule copy per simulation</h4>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-java hljs" data-lang="java">public SingleScheduleContext(OptimizationContextSingle singleCoc, Clock clock) {
+  this.userEventsEshSchedule = singleCoc.userEventsEsh().createRun();
+  ...
+}</code></pre>
+</div>
+</div>
+<div class="admonitionblock warning">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-warning" title="Warning"></i>
+</td>
+<td class="content">
+Always call <code>createRun()</code> per simulation and do not share the copy between simulations, otherwise the completion state influences other simulations.
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_simulator_run_the_event_per_period"><a class="anchor" href="#_simulator_run_the_event_per_period"></a>4.6.4. Simulator: run the event per period</h4>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-java hljs" data-lang="java">var event = single.userEventsEshSchedule.getEventByPeriod(period.indexRange());
+if (event != null) {
+  var runContext = new EvseUserEventManager.RunContext(eshMode, baseMode,
+      applySetPointForAllPhases, isEvConnected);
+
+  if (event.isExecutionPossible(runContext)) {
+    event.run(runContext, new ScheduleEditor() {
+      @Override public void markEventAsCompleted() {
+        single.userEventsEshSchedule.markEventAsCompleted(period.indexRange(), event);
+      }
+    });
+  }
+}
+var targetMode = runContext.getModeToApply() != null ? runContext.getModeToApply() : baseMode;</code></pre>
+</div>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>The flow matches the live cycle; instead of <code>completeEvent</code>, <code>markEventAsCompleted(range, event)</code> is called on the <strong>copy</strong>.</p>
+</li>
+<li>
+<p><code>getEventByPeriod(indexRange)</code> only considers uncompleted events and prefers an event spanning multiple sub-periods.</p>
+</li>
+<li>
+<p>Completion applies from the given period onwards to all following periods.</p>
+</li>
+<li>
+<p>The RunContext must be built from simulated values (e.g. the ESH mode of the period), not from live values.</p>
+</li>
+<li>
+<p>Simulated charged energy is passed to the active event via <code>trackChargedEnergy(&#8230;&#8203;)</code> after the power distribution of the period.</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_evaluator_assessment_after_the_run"><a class="anchor" href="#_evaluator_assessment_after_the_run"></a>4.6.5. Evaluator: assessment after the run</h4>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-java hljs" data-lang="java">if (period == gsc.goc.periods().getLast()) {
+  for (var event : single.userEventsEshSchedule.getEvents()) {
+      event.evaluateWholeEshRun(fitness);
+  }
+}</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p><code>getEvents()</code> returns all events including completed ones. This allows events to assess the whole run (e.g. a constraint if a target was not reached).</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_esh_method_overview"><a class="anchor" href="#_esh_method_overview"></a>4.6.6. ESH method overview</h4>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 50%;">
+<col style="width: 50%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Method</th>
+<th class="tableblock halign-left valign-top">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>createEshSnapshot(periods)</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Snapshot for the optimization run.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>UserEventsEsh.getBaseEventInstances()</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Base events, e.g. to fill the component specific <code>EshContext</code>.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>UserEventsEsh.createRun()</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">New <code>EshSchedule</code> copy per simulation.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>EshSchedule.getEventByPeriod(int | IndexRange)</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Active (uncompleted) event of the period(s).</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>EshSchedule.markEventAsCompleted(period, event)</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Mark event as completed from the period onwards.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>EshSchedule.isEventCompleted(period, event)</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Query the completion state.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>EshSchedule.getEvents()</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">All events, e.g. for the fitness evaluation.</p></td>
+</tr>
+</tbody>
+</table>
+<div class="paragraph">
+<p>Reference: <code>EvseEnergyScheduler.buildEnergyScheduleHandler(&#8230;&#8203;)</code>.</p>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_react_to_schedule_changes_optional"><a class="anchor" href="#_react_to_schedule_changes_optional"></a>4.7. React to schedule changes (optional)</h3>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-java hljs" data-lang="java">manager.getOnUpdatedSchedule().subscribe(this.onScheduleUpdate);
+// when removing:
+manager.getOnUpdatedSchedule().unsubscribe(this.onScheduleUpdate);</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_store_via_the_ui_json_api"><a class="anchor" href="#_store_via_the_ui_json_api"></a>4.8. Store via the UI (JSON API)</h3>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-java hljs" data-lang="java">JSCalendarApi.buildJsonApiRoutes(builder, StoredUserEvent.GenericPayload.serializer(),
+    new JSCalendarApi.EventManagerStoreHandler(this.userEventManager, this.componentManager, this.id(), ...));</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_clean_up_deactivate"><a class="anchor" href="#_clean_up_deactivate"></a>4.9. Clean up (@Deactivate)</h3>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-java hljs" data-lang="java">if (this.userEventManager != null) {
+  this.userEventManager.dispose();
+}</code></pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_public_api_overview"><a class="anchor" href="#_public_api_overview"></a>5. Public API overview</h2>
+<div class="sectionbody">
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 50%;">
+<col style="width: 50%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Method</th>
+<th class="tableblock halign-left valign-top">Usage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>setStoredEventsByJsCalendar(tasks)</code> / <code>setStoredEvents(list)</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Set events (blocking).</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>updateSchedule()</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Trigger a recalculation, returns <code>CompletableFuture&lt;Void&gt;</code>.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>getActiveEvent()</code> / <code>getActiveSchedule()</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Current event / schedule; <code>null</code> if none.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>completeEvent(event)</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Mark event as completed.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>createSnapshot()</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Frozen view (<code>UserEvents</code>) to pass on; completions are forwarded to the manager.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>buildScheduleContext()</code> / <code>buildTimeSpan()</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Abstract, <code>protected</code>; implemented by the component specific manager. A <code>null</code> context results in an empty schedule.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>createEshSnapshot(periods)</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Data for the Energy Scheduler (<code>UserEventsEsh</code>).</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>getOnUpdatedSchedule()</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Subscribable for schedule updates.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>getEventDefinitions()</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Supported event types.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>dispose()</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Release resources.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_pitfalls"><a class="anchor" href="#_pitfalls"></a>6. Pitfalls</h2>
+<div class="sectionbody">
+<div class="ulist">
+<ul>
+<li>
+<p>The schedule only updates on new events, completion or explicit trigger - so report state changes (<code>setEvseState</code> / <code>updateSchedule()</code>).</p>
+</li>
+<li>
+<p>As long as the state (EvseState) is <code>null</code>, the schedule is empty and there is no active event.</p>
+</li>
+<li>
+<p>Always check <code>getActiveEvent()</code> for <code>null</code>.</p>
+</li>
+<li>
+<p>Do not forget <code>dispose()</code>.</p>
+</li>
+<li>
+<p><code>updateSchedule()</code> after <code>dispose()</code> returns a failed future.</p>
+</li>
+<li>
+<p>Test templates: <code>EvseManualUserEventTest</code>, <code>EvseSmartUserEventTest</code>, <code>UserEventManagerTest</code>.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p><a href="https://github.com/OpenEMS/openems/tree/develop/io.openems.edge.common/src/io/openems/edge/common/userevent/manager">Source Code <span class="icon"><i class="fa fa-github"></i></span></a></p>
+</div>
+</div>
+</div>
+</article>
+  </div>
+</main>
+</div>
+<script id="site-script" src="../../../../../_/js/site.js" data-ui-root-path="../../../../../_"></script>
+<script async src="../../../../../_/js/vendor/highlight.js"></script>
+  </body>
+</html>
